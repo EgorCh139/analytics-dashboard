@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: 'Inter', sans-serif;
+
+  /* Палитра в духе референса */
+  --color-brand-magenta: #C93B9B;
+  --color-brand-magenta-hover: #B02E86;
+  --color-brand-violet: #7C3AED;
+  --color-surface-dark: #1B1136;
+  --color-card-dark: #261947;
+  --color-surface-light: #F6F4FB;
+}
+
+html {
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Тонкий скроллбар для таблиц и боковой шторки */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(139, 92, 246, 0.35);
+  border-radius: 9999px;
+}

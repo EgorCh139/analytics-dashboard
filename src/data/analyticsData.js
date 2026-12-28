@@ -1,0 +1,208 @@
+export const periodOptions = [
+  { id: '7d', label: '7 дней' },
+  { id: '30d', label: '30 дней' },
+  { id: '90d', label: 'Квартал' },
+]
+
+export const analyticsByPeriod = {
+  '7d': {
+    kpis: [
+      {
+        id: 'revenue',
+        label: 'Выручка',
+        value: '642 000 ₽',
+        delta: '+14.2%',
+        positive: true,
+      },
+      {
+        id: 'leads',
+        label: 'Новые лиды',
+        value: '184',
+        delta: '+8.5%',
+        positive: true,
+      },
+      {
+        id: 'conversion',
+        label: 'Конверсия',
+        value: '6.4%',
+        delta: '-0.6%',
+        positive: false,
+      },
+      {
+        id: 'avgCheck',
+        label: 'Средний чек',
+        value: '54 400 ₽',
+        delta: '+5.1%',
+        positive: true,
+      },
+    ],
+    labels: ['Пн', 'Вт', 'Ср', 'Чт', 'Пт', 'Сб', 'Вс'],
+    revenueSeries: [78, 92, 85, 104, 118, 86, 79],
+    leadsSeries: [22, 27, 25, 31, 34, 24, 21],
+    channels: [
+      { name: 'Поиск', value: 38, color: '#C93B9B' },
+      { name: 'Telegram', value: 29, color: '#8B5CF6' },
+      { name: 'Таргет', value: 21, color: '#22D3EE' },
+      { name: 'Рекомендации', value: 12, color: '#F59E0B' },
+    ],
+  },
+
+  '30d': {
+    kpis: [
+      {
+        id: 'revenue',
+        label: 'Выручка',
+        value: '2 840 000 ₽',
+        delta: '+19.8%',
+        positive: true,
+      },
+      {
+        id: 'leads',
+        label: 'Новые лиды',
+        value: '742',
+        delta: '+12.1%',
+        positive: true,
+      },
+      {
+        id: 'conversion',
+        label: 'Конверсия',
+        value: '7.1%',
+        delta: '+1.2%',
+        positive: true,
+      },
+      {
+        id: 'avgCheck',
+        label: 'Средний чек',
+        value: '58 900 ₽',
+        delta: '-1.8%',
+        positive: false,
+      },
+    ],
+    labels: ['Нед 1', 'Нед 2', 'Нед 3', 'Нед 4'],
+    revenueSeries: [610, 690, 745, 795],
+    leadsSeries: [165, 182, 194, 201],
+    channels: [
+      { name: 'Поиск', value: 34, color: '#C93B9B' },
+      { name: 'Telegram', value: 31, color: '#8B5CF6' },
+      { name: 'Таргет', value: 23, color: '#22D3EE' },
+      { name: 'Рекомендации', value: 12, color: '#F59E0B' },
+    ],
+  },
+
+  '90d': {
+    kpis: [
+      {
+        id: 'revenue',
+        label: 'Выручка',
+        value: '8 120 000 ₽',
+        delta: '+26.4%',
+        positive: true,
+      },
+      {
+        id: 'leads',
+        label: 'Новые лиды',
+        value: '2 190',
+        delta: '+17.0%',
+        positive: true,
+      },
+      {
+        id: 'conversion',
+        label: 'Конверсия',
+        value: '6.8%',
+        delta: '+0.9%',
+        positive: true,
+      },
+      {
+        id: 'avgCheck',
+        label: 'Средний чек',
+        value: '61 200 ₽',
+        delta: '+4.3%',
+        positive: true,
+      },
+    ],
+    labels: ['Октябрь', 'Ноябрь', 'Декабрь'],
+    revenueSeries: [2480, 2720, 2920],
+    leadsSeries: [680, 735, 775],
+    channels: [
+      { name: 'Поиск', value: 32, color: '#C93B9B' },
+      { name: 'Telegram', value: 28, color: '#8B5CF6' },
+      { name: 'Таргет', value: 26, color: '#22D3EE' },
+      { name: 'Рекомендации', value: 14, color: '#F59E0B' },
+    ],
+  },
+}
+
+export const statusMeta = {
+  paid: { label: 'Оплачено', tone: 'emerald' },
+  pending: { label: 'В работе', tone: 'amber' },
+  rejected: { label: 'Отказ', tone: 'rose' },
+}
+
+export const initialTransactions = [
+  {
+    id: 'MP-1048',
+    client: 'Алина Морозова',
+    company: 'Онлайн-школа «Метод»',
+    channel: 'Telegram',
+    product: 'Тариф Команда (12 мест)',
+    amount: 144000,
+    status: 'paid',
+    date: '2026-12-27',
+    manager: 'Илья Сорокин',
+  },
+  {
+    id: 'MP-1047',
+    client: 'Денис Орлов',
+    company: 'Студия «Свет»',
+    channel: 'Поиск',
+    product: 'Аудит воронки + дашборд',
+    amount: 85000,
+    status: 'pending',
+    date: '2026-12-26',
+    manager: 'Мария Белова',
+  },
+  {
+    id: 'MP-1046',
+    client: 'Екатерина Ким',
+    company: 'ИП Ким Е.В.',
+    channel: 'Таргет',
+    product: 'Базовый курс аналитики',
+    amount: 39000,
+    status: 'paid',
+    date: '2026-12-24',
+    manager: 'Илья Сорокин',
+  },
+  {
+    id: 'MP-1045',
+    client: 'Роман Громов',
+    company: 'ООО «СеверЛогистик»',
+    channel: 'Рекомендации',
+    product: 'Корпоративный доступ',
+    amount: 210000,
+    status: 'rejected',
+    date: '2026-12-22',
+    manager: 'Алексей Волков',
+  },
+  {
+    id: 'MP-1044',
+    client: 'Ольга Савельева',
+    company: 'Агентство «Контекст+»',
+    channel: 'Telegram',
+    product: 'Pro-подписка (год)',
+    amount: 96000,
+    status: 'paid',
+    date: '2026-12-19',
+    manager: 'Мария Белова',
+  },
+  {
+    id: 'MP-1043',
+    client: 'Артём Власов',
+    company: 'BrandCraft',
+    channel: 'Поиск',
+    product: 'Кастомный отчёт',
+    amount: 62000,
+    status: 'pending',
+    date: '2026-12-16',
+    manager: 'Алексей Волков',
+  },
+]
